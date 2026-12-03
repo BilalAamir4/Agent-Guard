@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+dist/
+.env
+.agentguard/
+*.sqlite
+.pytest_cache/
+.ruff_cache/

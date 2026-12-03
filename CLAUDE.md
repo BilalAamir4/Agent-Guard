@@ -62,4 +62,4 @@ uv run agentguard scan --job PATH        # stub until M12: validates the job con
 
 | Module | Status |
 | --- | --- |
-| M0 Foundations | not started |
+| M0 Foundations | in progress (A done) |
